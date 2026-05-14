@@ -1,36 +1,99 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 📋 Todo List App — Neo-Brutalism Edition
 
-## Getting Started
+![Next.js](https://img.shields.io/badge/Next.js-16.2.6-black?style=flat-square&logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=flat-square&logo=typescript)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.x-06B6D4?style=flat-square&logo=tailwindcss)
+![Zustand](https://img.shields.io/badge/Zustand-5.x-orange?style=flat-square)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-12.x-0055FF?style=flat-square&logo=framer)
+![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-000000?style=flat-square&logo=vercel)
 
-First, run the development server:
+A modern, responsive **To-Do List App** built with **Next.js 16** and styled in **Neo-Brutalism** — bold borders, hard shadows, vibrant colors, and zero apologies.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+> 🔗 **Live Demo:** [todo-list-app-livid-theta.vercel.app](https://todo-list-app-livid-theta.vercel.app)
+
+---
+
+## ✨ Features
+
+| Feature | Description |
+|---|---|
+| ✅ **Add Tasks** | Quick-add with a stylish Neo-Brutalism input |
+| ❌ **Delete Tasks** | Remove tasks with a single click |
+| 🔄 **Toggle Status** | Mark tasks as complete / incomplete |
+| 📊 **Live Stats** | See active and completed task counts |
+| 🔍 **Smart Filters** | Filter by All / Active / Completed |
+| 🌙 **Dark Mode** | Toggle light/dark theme (persisted to localStorage) |
+| 🎯 **Local Storage** | Tasks survive page refreshes |
+| 🎬 **Smooth Animations** | Spring-based entry/exit via Framer Motion |
+| 🔔 **Toast Notifications** | Feedback on add / delete actions |
+| 📱 **Responsive** | Works perfectly on mobile & desktop |
+
+## 🎨 Neo-Brutalism Design
+
+```
+🧱 Hard drop shadows    —  shadow-[4px_4px_0px_0px_#000]
+✏️ Bold outlines         —  border-[3px] border-black
+🎨 Vibrant palette      —  yellow, purple, hot pink, neon green
+🔠 Dominant typography  —  extra-bold, uppercase
+📐 Geometric simplicity —  minimal border-radius
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Quick Start
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm install
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## Learn More
+### Other Commands
 
-To learn more about Next.js, take a look at the following resources:
+| Command | Action |
+|---|---|
+| `npm run build` | Production build |
+| `npm run lint` | Run ESLint |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🧱 Tech Stack
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **[Next.js 16](https://nextjs.org)** — App Router, React 19
+- **[TypeScript](https://www.typescriptlang.org)** — Strict mode
+- **[Tailwind CSS v4](https://tailwindcss.com)** — CSS-first config, `@theme` directives
+- **[Zustand](https://github.com/pmndrs/zustand)** — Lightweight state with `persist` middleware
+- **[Framer Motion](https://www.framer.com/motion)** — Spring animations & `AnimatePresence`
+- **[Sonner](https://sonner.emilkowal.ski)** — Toast notifications
+- **[Lucide React](https://lucide.dev)** — Clean, consistent icons
 
-## Deploy on Vercel
+## 📁 Project Structure
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```
+app/
+├── globals.css        # Tailwind v4 + Neo-Brutalism theme
+├── layout.tsx         # Root layout (Geist font, ThemeProvider)
+└── page.tsx           # Renders TodoApp
+components/
+├── ThemeProvider.tsx  # Dark/light mode context
+├── ThemeToggle.tsx    # Sun/Moon toggle button
+├── TodoApp.tsx        # Main composition + Toaster
+├── TodoInput.tsx      # Add task input
+├── TodoItem.tsx       # Individual task row
+├── TodoList.tsx       # Filtered list with AnimatePresence
+├── TodoFilter.tsx     # All / Active / Completed tabs
+├── TodoStats.tsx      # Task counter
+└── EmptyState.tsx     # Illustrated empty state
+lib/
+├── store.ts           # Zustand todo store (localStorage)
+└── utils.ts           # cn() helper & generateId()
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🌐 Deploy on Vercel
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/bazilzputraa/todo-list-app)
+
+The easiest way to deploy your Next.js app — just click the button above.
+
+---
+
+<p align="center">
+  Built with ❤️ using Next.js &bull; Designed in Neo-Brutalism
+</p>
